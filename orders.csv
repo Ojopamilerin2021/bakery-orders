@@ -1,0 +1,4 @@
+order_id, item, quantity, price
+1001, Sourdough loaf, 2, 4.50
+1002, Croissant, 6, 2.25
+1003, Blueberry muffin, 4, 3.00  
